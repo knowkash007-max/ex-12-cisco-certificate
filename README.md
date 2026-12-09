@@ -1,6 +1,6 @@
 # ex-12-cisco-certificate
 
-# Cisco Course Completion Certificates[CCNA-_Introduction_to_Networks_certificate_knowkash007-gmail-com_ee3195b1-0332-4cfc-ba9c-fc6948176cfe (1).pdf](https://github.com/user-attachments/files/36106190/CCNA-_Introduction_to_Networks_certificate_knowkash007-gmail-com_ee3195b1-0332-4cfc-ba9c-fc6948176cfe.1.pdf)
+# Cisco Course Completion Certificates
 
 
 ## About This Repository
@@ -16,6 +16,8 @@ The following certificates demonstrate my successful completion of Cisco network
 ### 1. Cisco Course Certificates
 
 The certificates are available in the `certificates` folder of this repository.
+<img width="812" height="552" alt="image" src="https://github.com/user-attachments/assets/3f25b535-adb7-494c-9e3e-89c2908f0563" />
+<img width="937" height="722" alt="image" src="https://github.com/user-attachments/assets/cd5b35fe-60a5-40d0-b4ab-b115119dda3d" />
 
 
 
